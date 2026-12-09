@@ -18,7 +18,7 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/united-adstir/adstirsdk-swift-package.git",
-            exact: "2.17.9"
+            exact: "2.17.10"
         )
     ],
     targets: [
@@ -33,8 +33,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdstirAdsLevelPlayAdapter",
-            url: "https://dl.ad-stir.com/sdk/spm/2.17.9/ISAdstirMediationAdapter.xcframework.zip",
-            checksum: "ee07b710bb62fab8e219fda5fe44c80164f6ce1583c016272633d4bfca9f3c6a"
+            url: "https://dl.ad-stir.com/sdk/spm/2.17.10/ISAdstirMediationAdapter.xcframework.zip",
+            checksum: "cab49a673698a88fecdde66877445a15200390668fe582b5ec5fac17c1d3e03f"
         ),
     ]
 )
